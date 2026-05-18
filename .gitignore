@@ -1,0 +1,5 @@
+!output/.gitkeep
+output/*
+!.tmp_patches/.gitkeep
+.tmp_patches/*
+*.so
